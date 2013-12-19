@@ -4,7 +4,7 @@ Quick System Info is an utility application for quick access of the basic system
 
 # FAQ
 
-Check out the [FAQ] for frequently asked questions.
+Check out the [FAQ](https://github.com/qauck/qsysinfo/wiki/FAQ) for frequently asked questions.
 
 # Features
 
