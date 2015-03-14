@@ -1,5 +1,5 @@
-# [FAQ](https://github.com/qauck/qsysinfo/wiki/FAQ)
+# FAQ(https://github.com/qauck/qsysinfo/wiki/FAQ)
 
-# [Features](https://github.com/qauck/qsysinfo/wiki/Features)
+# Features(https://github.com/qauck/qsysinfo/wiki/Features)
 
-# [FAQ](https://github.com/qauck/qsysinfo/wiki/FAQ)
+# Features Text Only(https://github.com/qauck/qsysinfo/wiki/FeaturesTextOnly)
